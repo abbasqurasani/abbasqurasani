@@ -1,16 +1,20 @@
-## Hi there 👋
+### Editorial Infrastructure, Meta-Research & Peer-Review Tooling
 
-<!--
-**abbasqurasani/abbasqurasani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Engineer and researcher building structured software systems, reporting workflows, and reproducibility infrastructure for open-access scholarly communication.
 
-Here are some ideas to get you started:
+This profile organizes public architectures, open data schemas, and workflow standards alongside ongoing private system development (*as open as possible, as closed as required*).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+#### Focus Areas & Repositories
+
+| Hub / Project | Scope | Status |
+| :--- | :--- | :--- |
+| [**`editorial360`**](https://github.com/abbasqurasani/editorial360) | Multi-role editorial workflow, triage, double-blind peer review, and revision-tracking architecture | Architecture & Sample Output |
+| [**`peer-review-schemas`**](https://github.com/abbasqurasani/peer-review-schemas) | Open TypeScript/JSON schemas for manuscript lifecycle states, revision versioning, and scorecard rubrics | Open Spec |
+| [**`editorial-triage-checklists`**](https://github.com/abbasqurasani/editorial-triage-checklists) | Standardized intake, COI/ethics verification, and authorship-change governance checklists for small journals | Open Standard |
+
+---
+
+#### Core Stack
+`TypeScript` · `Next.js` · `React` · `PostgreSQL` · `Object Storage` · `SMTP Workflows`
